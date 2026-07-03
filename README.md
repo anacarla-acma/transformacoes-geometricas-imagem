@@ -38,6 +38,6 @@ Para além do processamento visual, o script realiza análises matemáticas das 
 
 Por conter dependências específicas do ecossistema Google Colab (`from google.colab import files`), o código foi desenhado para correr preferencialmente em notebooks Jupyter na nuvem.
 
-1. Copie o código do ficheiro `main.py`.
+1. Copie o código do ficheiro `transformacoes.py`.
 2. Cole numa célula do Google Colab.
 3. Execute a célula, faça o upload da sua imagem e siga as instruções numéricas no terminal.
